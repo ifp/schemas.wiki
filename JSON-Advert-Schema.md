@@ -47,7 +47,8 @@ Versioning follows
       "required": [
         "processed_at",
         "processed_at_unix_ts"
-      ]
+      ],
+      "additionalProperties": false
     },
     "advert": {
       "type": "object",
@@ -153,13 +154,15 @@ Versioning follows
         "live_at",
         "significantly_updated_at",
         "restrict_site_visibility"
-      ]
+      ],
+      "additionalProperties": false
     },
     "property": {
       "type": "object",
       "properties": {
         "status": {
-          "type": "string"
+          "type": "string",
+          "enum": ["for_sale", "let", "sold", "sold_subject_to_contract", "to_let", "under_offer", "withdrawn"]
         },
         "title_en": {
           "type": "string"
@@ -595,7 +598,8 @@ Versioning follows
         "diagnostic_surveys",
         "attributes",
         "images"
-      ]
+      ],
+      "additionalProperties": false
     }
   },
   "required": [
@@ -606,6 +610,7 @@ Versioning follows
     "metadata",
     "advert",
     "property"
-  ]
+  ],
+  "additionalProperties": false
 }
 ```
