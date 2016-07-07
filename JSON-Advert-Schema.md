@@ -69,43 +69,43 @@ Versioning follows
           "type": "string"
         },
         "agency_office_name": {
-          "type": "null"
+          "type": ["string", "null"]
         },
         "agency_office_code": {
-          "type": "null"
+          "type": ["string", "null"]
         },
         "agency_office_phone": {
-          "type": "null"
+          "type": ["string", "null"]
         },
         "agency_office_email": {
-          "type": "null"
+          "type": ["string", "null"]
         },
         "agent_name": {
-          "type": "null"
+          "type": ["string", "null"]
         },
         "agent_phone": {
-          "type": "null"
+          "type": ["string", "null"]
         },
         "agent_email": {
-          "type": "null"
+          "type": ["string", "null"]
         },
         "reference": {
-          "type": "string"
+          "type": ["string", "null"]
         },
         "type": {
-          "type": "string"
+          "type": ["string", "null"]
         },
         "format": {
-          "type": "string"
+          "type": ["string", "null"]
         },
         "status": {
-          "type": "string"
+          "type": ["string", "null"]
         },
         "url": {
-          "type": "string"
+          "type": ["string", "null"]
         },
         "feed_url": {
-          "type": "string"
+          "type": ["string", "null"]
         },
         "created_at": {
           "type": "string",
@@ -120,10 +120,14 @@ Versioning follows
           "format": "date-time"
         },
         "significantly_updated_at": {
-          "type": "string"
+          "type": "string",
+          "format": "date-time"
         },
         "restrict_site_visibility": {
-          "type": "null"
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
         }
       },
       "required": [
