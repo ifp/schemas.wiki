@@ -127,7 +127,8 @@ Versioning follows
           "type": "array",
           "items": {
             "type": "number"
-          }
+          },
+          "uniqueItems": true
         }
       },
       "required": [
