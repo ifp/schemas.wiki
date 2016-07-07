@@ -2,8 +2,9 @@ This schema represents the Advert object used within the IFP systems. Currently 
 
 Versioning follows 
 
-- [SchemaVer](http://snowplowanalytics.com/blog/2014/05/13/introducing-schemaver-for-semantic-versioning-of-schemas/)
-- [Self-Describing JSONs](http://snowplowanalytics.com/blog/2014/05/15/introducing-self-describing-jsons/)
+- [SchemaVer](https://github.com/ifp/iglu/wiki/SchemaVer)
+- [Self-Describing JSON Schema](https://github.com/ifp/iglu/wiki/Self-describing-JSON-Schemas)
+- [Self-Describing JSONs](https://github.com/ifp/iglu/wiki/Self-describing-JSON-Schemas)
 
 ```json
 {
