@@ -1,6 +1,15 @@
+This schema represents the Advert object used within the IFP systems. Currently it only supports Sale Adverts.
+
+Versioning follows 
+
+- [SchemaVer](http://snowplowanalytics.com/blog/2014/05/13/introducing-schemaver-for-semantic-versioning-of-schemas/)
+- [Self-Describing JSONs](http://snowplowanalytics.com/blog/2014/05/15/introducing-self-describing-jsons/)
+
 ```json
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "IFP JSON Advert Schema",
+  "description": "The JSON schema of property adverts within the IFP systems. Currently supports sale properties only.",
   "type": "object",
   "properties": {
     "action": {
