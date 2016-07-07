@@ -1,0 +1,585 @@
+```json
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "action": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "api_version": {
+          "type": "string"
+        },
+        "processed_at": {
+          "type": "string"
+        },
+        "processed_at_unix_ts": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "api_version",
+        "processed_at",
+        "processed_at_unix_ts"
+      ]
+    },
+    "advert": {
+      "type": "object",
+      "properties": {
+        "agency_id": {
+          "type": "string"
+        },
+        "agency_name": {
+          "type": "string"
+        },
+        "agency_phone": {
+          "type": "string"
+        },
+        "agency_email": {
+          "type": "string"
+        },
+        "agency_office_name": {
+          "type": "null"
+        },
+        "agency_office_code": {
+          "type": "null"
+        },
+        "agency_office_phone": {
+          "type": "null"
+        },
+        "agency_office_email": {
+          "type": "null"
+        },
+        "agent_name": {
+          "type": "null"
+        },
+        "agent_phone": {
+          "type": "null"
+        },
+        "agent_email": {
+          "type": "null"
+        },
+        "reference": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "format": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "feed_url": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string"
+        },
+        "live_at": {
+          "type": "null"
+        },
+        "significantly_updated_at": {
+          "type": "string"
+        },
+        "restrict_site_visibility": {
+          "type": "null"
+        }
+      },
+      "required": [
+        "agency_id",
+        "agency_name",
+        "agency_phone",
+        "agency_email",
+        "agency_office_name",
+        "agency_office_code",
+        "agency_office_phone",
+        "agency_office_email",
+        "agent_name",
+        "agent_phone",
+        "agent_email",
+        "reference",
+        "type",
+        "format",
+        "status",
+        "url",
+        "feed_url",
+        "created_at",
+        "updated_at",
+        "live_at",
+        "significantly_updated_at",
+        "restrict_site_visibility"
+      ]
+    },
+    "property": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "title_en": {
+          "type": "string"
+        },
+        "title_fr": {
+          "type": "string"
+        },
+        "description_en": {
+          "type": "string"
+        },
+        "description_fr": {
+          "type": "string"
+        },
+        "geo": {
+          "type": "object",
+          "properties": {
+            "locality": {
+              "type": "object",
+              "properties": {
+                "api_version": {
+                  "type": "string"
+                },
+                "country_name": {
+                  "type": "string"
+                },
+                "country_code": {
+                  "type": "string"
+                },
+                "data": {
+                  "type": "object",
+                  "properties": {
+                    "location": {
+                      "type": "object",
+                      "properties": {
+                        "lat": {
+                          "type": "string"
+                        },
+                        "lon": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "lat",
+                        "lon"
+                      ]
+                    },
+                    "region_name": {
+                      "type": "string"
+                    },
+                    "region_tag": {
+                      "type": "string"
+                    },
+                    "department_name": {
+                      "type": "string"
+                    },
+                    "department_full_name": {
+                      "type": "string"
+                    },
+                    "department_code": {
+                      "type": "string"
+                    },
+                    "department_tag": {
+                      "type": "string"
+                    },
+                    "commune_id": {
+                      "type": "integer"
+                    },
+                    "commune_name": {
+                      "type": "string"
+                    },
+                    "commune_tag": {
+                      "type": "string"
+                    },
+                    "post_code": {
+                      "type": "string"
+                    },
+                    "full_location": {
+                      "type": "string"
+                    },
+                    "full_location_reverse": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "location",
+                    "region_name",
+                    "region_tag",
+                    "department_name",
+                    "department_full_name",
+                    "department_code",
+                    "department_tag",
+                    "commune_id",
+                    "commune_name",
+                    "commune_tag",
+                    "post_code",
+                    "full_location",
+                    "full_location_reverse"
+                  ]
+                },
+                "legacy_data": {
+                  "type": "object",
+                  "properties": {
+                    "nearest_p_locale_id": {
+                      "type": "integer"
+                    },
+                    "department_p_locale_id": {
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "nearest_p_locale_id",
+                    "department_p_locale_id"
+                  ]
+                }
+              },
+              "required": [
+                "api_version",
+                "country_name",
+                "country_code",
+                "data",
+                "legacy_data"
+              ]
+            },
+            "user_data": {
+              "type": "object",
+              "properties": {
+                "location": {
+                  "type": "string"
+                },
+                "post_code": {
+                  "type": "string"
+                },
+                "department": {
+                  "type": "null"
+                },
+                "department_name": {
+                  "type": "null"
+                },
+                "department_code": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "location",
+                "post_code",
+                "department",
+                "department_name",
+                "department_code"
+              ]
+            }
+          },
+          "required": [
+            "locality",
+            "user_data"
+          ]
+        },
+        "price": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "integer"
+            },
+            "currency": {
+              "type": "string"
+            },
+            "user_amount": {
+              "type": "integer"
+            },
+            "user_currency": {
+              "type": "string"
+            },
+            "comment": {
+              "type": "string"
+            },
+            "tenure": {
+              "type": "string"
+            },
+            "qualifier": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "amount",
+            "currency",
+            "user_amount",
+            "user_currency",
+            "comment",
+            "tenure",
+            "qualifier"
+          ]
+        },
+        "room_totals": {
+          "type": "object",
+          "properties": {
+            "bedrooms": {
+              "type": "integer"
+            },
+            "bathrooms": {
+              "type": "integer"
+            },
+            "reception_rooms": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "bedrooms",
+            "bathrooms",
+            "reception_rooms"
+          ]
+        },
+        "floor_area": {
+          "type": "object",
+          "properties": {
+            "size": {
+              "type": "integer"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "user_size": {
+              "type": "integer"
+            },
+            "user_unit": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "size",
+            "unit",
+            "user_size",
+            "user_unit"
+          ]
+        },
+        "land_area": {
+          "type": "object",
+          "properties": {
+            "size": {
+              "type": "integer"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "user_size": {
+              "type": "integer"
+            },
+            "user_unit": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "size",
+            "unit",
+            "user_size",
+            "user_unit"
+          ]
+        },
+        "diagnostic_surveys": {
+          "type": "object",
+          "properties": {
+            "dpe": {
+              "type": "object",
+              "properties": {
+                "number": {
+                  "type": "integer"
+                },
+                "letter": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "number",
+                "letter",
+                "date"
+              ]
+            },
+            "ges": {
+              "type": "object",
+              "properties": {
+                "number": {
+                  "type": "integer"
+                },
+                "letter": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "number",
+                "letter",
+                "date"
+              ]
+            }
+          },
+          "required": [
+            "dpe",
+            "ges"
+          ]
+        },
+        "attributes": {
+          "type": "object",
+          "properties": {
+            "types": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "conditions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "purposes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "internal_features": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "external_features": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "settings": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "local_surroundings": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "local_activities": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "types",
+            "conditions",
+            "purposes",
+            "internal_features",
+            "external_features",
+            "settings",
+            "local_surroundings",
+            "local_activities"
+          ]
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "listing_position": {
+                "type": "integer"
+              },
+              "title": {
+                "type": "string"
+              },
+              "cloudinary_account": {
+                "type": "string"
+              },
+              "public_id": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              },
+              "width": {
+                "type": "integer"
+              },
+              "height": {
+                "type": "integer"
+              },
+              "format": {
+                "type": "string"
+              },
+              "bytes": {
+                "type": "integer"
+              },
+              "original_url": {
+                "type": "string"
+              },
+              "original_bytes": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "listing_position",
+              "title",
+              "cloudinary_account",
+              "public_id",
+              "version",
+              "width",
+              "height",
+              "format",
+              "bytes",
+              "original_url",
+              "original_bytes"
+            ]
+          }
+        }
+      },
+      "required": [
+        "status",
+        "title_en",
+        "title_fr",
+        "description_en",
+        "description_fr",
+        "geo",
+        "price",
+        "room_totals",
+        "floor_area",
+        "land_area",
+        "diagnostic_surveys",
+        "attributes",
+        "images"
+      ]
+    }
+  },
+  "required": [
+    "action",
+    "id",
+    "updated_at",
+    "created_at",
+    "metadata",
+    "advert",
+    "property"
+  ]
+}
+```
