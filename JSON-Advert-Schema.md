@@ -4,13 +4,19 @@ Versioning follows
 
 - [SchemaVer](https://github.com/ifp/iglu/wiki/SchemaVer)
 - [Self-Describing JSON Schema](https://github.com/ifp/iglu/wiki/Self-describing-JSON-Schemas)
-- [Self-Describing JSONs](https://github.com/ifp/iglu/wiki/Self-describing-JSON-Schemas)
+- [Self-Describing JSONs](https://github.com/ifp/iglu/wiki/Self-describing-JSONs)
 
 ```json
 {
-  "$schema": "http://json-schema.org/draft-04/schema#",
+  "$schema": "http://iglucentral.com/schemas/com.snowplowanalytics.self-desc/schema/jsonschema/1-0-0#",
   "title": "IFP JSON Advert Schema",
   "description": "The JSON schema of property adverts within the IFP systems. Currently supports sale properties only.",
+  "self": {
+    "vendor": "com.french-property.schemas.json",
+    "name": "sale_property_advert",
+    "format": "jsonschema",
+    "version": "1-0-0"
+  }  
   "type": "object",
   "properties": {
     "action": {
