@@ -36,9 +36,6 @@ Versioning follows
     "metadata": {
       "type": "object",
       "properties": {
-        "api_version": {
-          "type": "string"
-        },
         "processed_at": {
           "type": "string",
           "format": "date-time"
@@ -48,7 +45,6 @@ Versioning follows
         }
       },
       "required": [
-        "api_version",
         "processed_at",
         "processed_at_unix_ts"
       ]
@@ -93,13 +89,16 @@ Versioning follows
           "type": ["string", "null"]
         },
         "type": {
-          "type": ["string", "null"]
+          "type": ["string", "null"],
+          "enum": ["sale"]
         },
         "format": {
-          "type": ["string", "null"]
+          "type": ["string", "null"],
+          "enum": ["standard", "premium"]
         },
         "status": {
-          "type": ["string", "null"]
+          "type": ["string", "null"],
+          "enum": ["online", "offline"]
         },
         "url": {
           "type": ["string", "null"]
@@ -126,7 +125,7 @@ Versioning follows
         "restrict_site_visibility": {
           "type": "array",
           "items": {
-            "type": "number"
+            "type": "string"
           },
           "uniqueItems": true
         }
