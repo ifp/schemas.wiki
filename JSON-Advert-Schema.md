@@ -16,7 +16,7 @@ Versioning follows
     "name": "sale_property_advert",
     "format": "jsonschema",
     "version": "1-0-0"
-  }  
+  },
   "type": "object",
   "properties": {
     "action": {
@@ -26,10 +26,12 @@ Versioning follows
       "type": "string"
     },
     "updated_at": {
-      "type": "string"
+      "type": "string",
+      "format": "date-time"
     },
     "created_at": {
-      "type": "string"
+      "type": "string",
+      "format": "date-time"
     },
     "metadata": {
       "type": "object",
@@ -38,7 +40,8 @@ Versioning follows
           "type": "string"
         },
         "processed_at": {
-          "type": "string"
+          "type": "string",
+          "format": "date-time"
         },
         "processed_at_unix_ts": {
           "type": "integer"
@@ -105,13 +108,16 @@ Versioning follows
           "type": "string"
         },
         "created_at": {
-          "type": "string"
+          "type": "string",
+          "format": "date-time"
         },
         "updated_at": {
-          "type": "string"
+          "type": "string",
+          "format": "date-time"
         },
         "live_at": {
-          "type": "null"
+          "type": "null",
+          "format": "date-time"
         },
         "significantly_updated_at": {
           "type": "string"
