@@ -1,4 +1,4 @@
-This schema represents the Advert object used within the IFP systems. Currently it only supports Sale Adverts.
+This schema represents the Advert object used within the IFP systems. Currently it only supports Sale Adverts (although there is forward-looking provision for some rental advert data).
 
 Versioning follows 
 
@@ -189,7 +189,9 @@ Versioning follows
                   "type": "string"
                 },
                 "country_code": {
-                  "type": "string"
+                  "type": "string",
+                  "minLength": 2,
+                  "maxLength": 2
                 },
                 "data": {
                   "type": "object",
