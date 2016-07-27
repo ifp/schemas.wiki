@@ -214,34 +214,34 @@ Versioning follows
                     "region_name": {
                       "type": "string",
                       "enum": ["Auvergne-Rhône-Alpes", "Brittany", "Burgundy-Franche-Comté", 
-                      "Centre-Val de Loire", "Corsica", "Grand Est", "Hauts-de-France", 
-                      "Normandy", "Nouvelle Aquitaine", "Occitanie", "Paris Ile-de-France", 
-                      "Pays de la Loire", "Provence-Alpes-Côte d'Azur"]
+                        "Centre-Val de Loire", "Corsica", "Grand Est", "Hauts-de-France", 
+                        "Normandy", "Nouvelle Aquitaine", "Occitanie", "Paris Ile-de-France", 
+                        "Pays de la Loire", "Provence-Alpes-Côte d'Azur"]
                     },
                     "region_tag": {
                       "type": "string",
                       "enum": ["auvergne-rhone-alpes", "brittany", "burgundy-franche-comte", 
-                      "centre-val de loire", "corsica", "grand est", "hauts-de-france", 
-                      "normandy", "nouvelle aquitaine", "occitanie", "paris ile-de-france", 
-                      "pays de la loire", "provence-alpes-cote d'azur"]
+                        "centre-val de loire", "corsica", "grand est", "hauts-de-france", 
+                        "normandy", "nouvelle aquitaine", "occitanie", "paris ile-de-france", 
+                        "pays de la loire", "provence-alpes-cote d'azur"]
                     },
                     "old_region_name": {
                       "type": "string",
                       "enum": ["Alsace", "Aquitaine", "Auvergne", "Brittany", "Burgundy", 
-                      "Centre-Val de Loire", "Champagne-Ardenne", "Corsica", "Franche-Comté", 
-                      "Languedoc-Roussillon", "Limousin", "Lorraine", "Lower-Normandy", 
-                      "Midi-Pyrénées", "Nord-Pas-de-Calais", "Paris Ile-de-France", 
-                      "Pays de la Loire", "Picardy", "Poitou-Charentes", 
-                      "Provence-Alpes-Côte d'Azur", "Rhône-Alpes", "Upper-Normandy"]
+                        "Centre-Val de Loire", "Champagne-Ardenne", "Corsica", "Franche-Comté", 
+                        "Languedoc-Roussillon", "Limousin", "Lorraine", "Lower-Normandy", 
+                        "Midi-Pyrénées", "Nord-Pas-de-Calais", "Paris Ile-de-France", 
+                        "Pays de la Loire", "Picardy", "Poitou-Charentes", 
+                        "Provence-Alpes-Côte d'Azur", "Rhône-Alpes", "Upper-Normandy"]
                     },
                     "old_region_tag": {
                       "type": "string",
                       "enum": ["alsace", "aquitaine", "auvergne", "brittany", "burgundy", 
-                      "centre-val de loire", "champagne-ardenne", "corsica", "franche-comte", 
-                      "languedoc-roussillon", "limousin", "lorraine", "lower-normandy", 
-                      "midi-pyrenees", "nord-pas-de-calais", "paris ile-de-france", 
-                      "pays de la loire", "picardy", "poitou-charentes", 
-                      "provence-alpes-cote d'azur", "rhone-alpes", "upper-normandy"]
+                        "centre-val de loire", "champagne-ardenne", "corsica", "franche-comte", 
+                        "languedoc-roussillon", "limousin", "lorraine", "lower-normandy", 
+                        "midi-pyrenees", "nord-pas-de-calais", "paris ile-de-france", 
+                        "pays de la loire", "picardy", "poitou-charentes", 
+                        "provence-alpes-cote d'azur", "rhone-alpes", "upper-normandy"]
                     },
                     "department_name": {
                       "type": "string"
