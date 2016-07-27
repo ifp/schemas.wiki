@@ -10,7 +10,8 @@ Versioning follows
 {
   "$schema": "http://iglucentral.com/schemas/com.snowplowanalytics.self-desc/schema/jsonschema/1-0-0#",
   "title": "IFP JSON Advert Schema",
-  "description": "The JSON schema of property adverts within the IFP systems. Currently supports sale properties only.",
+  "description": "The JSON schema of property adverts within the IFP systems. 
+                 Currently supports sale properties only.",
   "self": {
     "vendor": "com.french-property.schemas.json",
     "name": "sale_property_advert",
@@ -162,7 +163,8 @@ Versioning follows
       "properties": {
         "status": {
           "type": "string",
-          "enum": ["for_sale", "let", "sold", "sold_subject_to_contract", "to_let", "under_offer", "withdrawn"]
+          "enum": ["for_sale", "let", "sold", "sold_subject_to_contract", "to_let", 
+            "under_offer", "withdrawn"]
         },
         "title_en": {
           "type": "string"
@@ -244,7 +246,26 @@ Versioning follows
                         "provence-alpes-cote d'azur", "rhone-alpes", "upper-normandy"]
                     },
                     "department_name": {
-                      "type": "string"
+                      "type": "string",
+                      "enum": ["Ain", "Aisne", "Allier", "Alpes-Maritimes", 
+                        "Alpes-de-Haute-Provence", "Ardennes", "Ardèche", "Ariège", "Aube", 
+                        "Aude", "Aveyron", "Bas-Rhin", "Bouches-du-Rhône", "Calvados", "Cantal", 
+                        "Charente", "Charente-Maritime", "Cher", "Corrèze", "Corse-du-Sud", 
+                        "Creuse", "Côte-d'Or", "Côtes-d'Armor", "Deux-Sèvres", "Dordogne", 
+                        "Doubs", "Drôme", "Essonne", "Eure", "Eure-et-Loir", "Finistère", 
+                        "Gard", "Gers", "Gironde", "Haut-Rhin", "Haute-Corse", "Haute-Garonne", 
+                        "Haute-Loire", "Haute-Marne", "Haute-Savoie", "Haute-Saône", 
+                        "Haute-Vienne", "Hautes-Alpes", "Hautes-Pyrénées", "Hauts-de-Seine", 
+                        "Hérault", "Ille-et-Vilaine", "Indre", "Indre-et-Loire", "Isère", "Jura", 
+                        "Landes", "Loir-et-Cher", "Loire", "Loire-Atlantique", "Loiret", "Lot", 
+                        "Lot-et-Garonne", "Lozère", "Maine-et-Loire", "Manche", "Marne", 
+                        "Mayenne", "Meurthe-et-Moselle", "Meuse", "Morbihan", "Moselle", "Nièvre", 
+                        "Nord", "Oise", "Orne", "Paris", "Pas-de-Calais", "Puy-de-Dôme", 
+                        "Pyrénées-Atlantiques", "Pyrénées-Orientales", "Rhône", "Sarthe", 
+                        "Savoie", "Saône-et-Loire", "Seine-Maritime", "Seine-Saint-Denis", 
+                        "Seine-et-Marne", "Somme", "Tarn", "Tarn-et-Garonne", 
+                        "Territoire de Belfort", "Val-d'Oise", "Val-de-Marne", "Var", "Vaucluse", 
+                        "Vendée", "Vienne", "Vosges", "Yonne", "Yvelines"]
                     },
                     "department_full_name": {
                       "type": "string"
@@ -253,7 +274,27 @@ Versioning follows
                       "type": "string"
                     },
                     "department_tag": {
-                      "type": "string"
+                      "type": "string",
+                      "enum": ["ain", "aisne", "allier", "alpes-maritimes", 
+                        "alpes-de-haute-provence", "ardennes", "ardeche", "ariege", "aube", 
+                        "aude", "aveyron", "bas-rhin", "bouches-du-rhone", "calvados", 
+                        "cantal", "charente", "charente-maritime", "cher", "correze", 
+                        "corse-du-sud", "creuse", "cote-d'or", "cotes-d'armor", "deux-sevres", 
+                        "dordogne", "doubs", "drome", "essonne", "eure", "eure-et-loir", 
+                        "finistere", "gard", "gers", "gironde", "haut-rhin", "haute-corse", 
+                        "haute-garonne", "haute-loire", "haute-marne", "haute-savoie", 
+                        "haute-saone", "haute-vienne", "hautes-alpes", "hautes-pyrenees", 
+                        "hauts-de-seine", "herault", "ille-et-vilaine", "indre", 
+                        "indre-et-loire", "isere", "jura", "landes", "loir-et-cher", "loire", 
+                        "loire-atlantique", "loiret", "lot", "lot-et-garonne", "lozere", 
+                        "maine-et-loire", "manche", "marne", "mayenne", "meurthe-et-moselle", 
+                        "meuse", "morbihan", "moselle", "nievre", "nord", "oise", "orne", 
+                        "paris", "pas-de-calais", "puy-de-dome", "pyrenees-atlantiques", 
+                        "pyrenees-orientales", "rhone", "sarthe", "savoie", "saone-et-loire", 
+                        "seine-maritime", "seine-saint-denis", "seine-et-marne", "somme", 
+                        "tarn", "tarn-et-garonne", "territoire de belfort", "val-d'oise", 
+                        "val-de-marne", "var", "vaucluse", "vendee", "vienne", "vosges", 
+                        "yonne", "yvelines"]
                     },
                     "commune_id": {
                       "type": "integer"
