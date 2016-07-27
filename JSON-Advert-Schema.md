@@ -6,7 +6,7 @@ Versioning follows
 - [Self-Describing JSON Schema](https://github.com/ifp/iglu/wiki/Self-describing-JSON-Schemas)
 - [Self-Describing JSONs](https://github.com/ifp/iglu/wiki/Self-describing-JSONs)
 
-```json
+```JSON
 {
   "$schema": "http://iglucentral.com/schemas/com.snowplowanalytics.self-desc/schema/jsonschema/1-0-0#",
   "title": "IFP JSON Advert Schema",
