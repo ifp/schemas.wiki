@@ -21,7 +21,8 @@ Versioning follows
   "type": "object",
   "properties": {
     "action": {
-      "type": "string"
+      "type": "string",
+      "enum": ["upsert", "delete"]
     },
     "id": {
       "type": "string"
@@ -61,7 +62,7 @@ Versioning follows
           "type": "string"
         },
         "agency_phone": {
-          "type": "string"
+          "type": ["string", "null"]
         },
         "agency_email": {
           "type": "string"
@@ -95,12 +96,14 @@ Versioning follows
           "enum": ["sale"]
         },
         "format": {
-          "type": ["string", "null"],
-          "enum": ["standard", "premium"]
+          "type": ["string"],
+          "enum": ["standard", "premium"],
+          "default": "standard"
         },
         "status": {
-          "type": ["string", "null"],
-          "enum": ["online", "offline"]
+          "type": ["string"],
+          "enum": ["online", "offline"],
+          "default": "online"
         },
         "url": {
           "type": ["string", "null"]
@@ -117,7 +120,7 @@ Versioning follows
           "format": "date-time"
         },
         "live_at": {
-          "type": "null",
+          "type": ["string", "null"],
           "format": "date-time"
         },
         "significantly_updated_at": {
@@ -163,20 +166,21 @@ Versioning follows
       "properties": {
         "status": {
           "type": "string",
-          "enum": ["for_sale", "let", "sold", "sold_subject_to_contract", "to_let", 
-            "under_offer", "withdrawn"]
+          "enum": ["for_sale", "let", "sold", "sold_subject_to_contract", 
+            "to_let", "under_offer", "withdrawn"],
+          "default": "for_sale"
         },
         "title_en": {
           "type": "string"
         },
         "title_fr": {
-          "type": "string"
+          "type": ["string", "null"]
         },
         "description_en": {
           "type": "string"
         },
         "description_fr": {
-          "type": "string"
+          "type": ["string", "null"]
         },
         "geo": {
           "type": "object",
@@ -211,7 +215,8 @@ Versioning follows
                       "required": [
                         "lat",
                         "lon"
-                      ]
+                      ],
+                      "additionalProperties": false
                     },
                     "region_name": {
                       "type": "string",
@@ -289,12 +294,12 @@ Versioning follows
                         "Pyrénées-Orientales (66)", "Bas-Rhin (67)", "Haut-Rhin (68)", "Rhône (69)", 
                         "Haute-Saône (70)", "Saône-et-Loire (71)", "Sarthe (72)", "Savoie (73)", 
                         "Haute-Savoie (74)", "Paris (75)", "Seine-Maritime (76)",
-                         "Seine-et-Marne (77)", "Yvelines (78)", "Deux-Sèvres (79)", "Somme (80)", 
-                         "Tarn (81)", "Tarn-et-Garonne (82)", "Var (83)", "Vaucluse (84)", 
-                         "Vendée (85)", "Vienne (86)", "Haute-Vienne (87)", "Vosges (88)", 
-                         "Yonne (89)", "Territoire de Belfort (90)", "Essonne (91)", 
-                         "Hauts-de-Seine (92)", "Seine-Saint-Denis (93)", "Val-de-Marne (94)", 
-                         "Val-d'Oise (95)"]
+                        "Seine-et-Marne (77)", "Yvelines (78)", "Deux-Sèvres (79)", "Somme (80)", 
+                        "Tarn (81)", "Tarn-et-Garonne (82)", "Var (83)", "Vaucluse (84)", 
+                        "Vendée (85)", "Vienne (86)", "Haute-Vienne (87)", "Vosges (88)", 
+                        "Yonne (89)", "Territoire de Belfort (90)", "Essonne (91)", 
+                        "Hauts-de-Seine (92)", "Seine-Saint-Denis (93)", "Val-de-Marne (94)", 
+                        "Val-d'Oise (95)"]
                     },
                     "department_code": {
                       "type": "string",
@@ -340,7 +345,9 @@ Versioning follows
                       "type": "string"
                     },
                     "post_code": {
-                      "type": "string"
+                      "type": "string",
+                      "minLength": 5,
+                      "maxLength": 5
                     },
                     "full_location": {
                       "type": "string"
@@ -353,6 +360,8 @@ Versioning follows
                     "location",
                     "region_name",
                     "region_tag",
+                    "old_region_name",
+                    "old_region_tag",
                     "department_name",
                     "department_full_name",
                     "department_code",
@@ -363,7 +372,8 @@ Versioning follows
                     "post_code",
                     "full_location",
                     "full_location_reverse"
-                  ]
+                  ],
+                  "additionalProperties": false
                 },
                 "legacy_data": {
                   "type": "object",
@@ -378,7 +388,8 @@ Versioning follows
                   "required": [
                     "nearest_p_locale_id",
                     "department_p_locale_id"
-                  ]
+                  ],
+                  "additionalProperties": false
                 }
               },
               "required": [
@@ -387,64 +398,78 @@ Versioning follows
                 "country_code",
                 "data",
                 "legacy_data"
-              ]
+              ],
+            "additionalProperties": false
             },
             "user_data": {
               "type": "object",
               "properties": {
                 "location": {
-                  "type": "string"
+                  "type": ["string", "null"]
+                },
+                "nearest_town": {
+                  "type": ["string", "null"]
                 },
                 "post_code": {
-                  "type": "string"
+                  "type": ["string", "null"]
                 },
                 "department": {
-                  "type": "null"
+                  "type": ["string", "null"]
                 },
                 "department_name": {
-                  "type": "null"
+                  "type": ["string", "null"]
                 },
                 "department_code": {
-                  "type": "null"
+                  "type": ["string", "null"]
                 }
               },
               "required": [
                 "location",
+                "nearest_town",
                 "post_code",
                 "department",
                 "department_name",
                 "department_code"
-              ]
+              ],
+              "additionalProperties": false
             }
           },
           "required": [
             "locality",
             "user_data"
-          ]
+          ],
+          "additionalProperties": false
         },
         "price": {
           "type": "object",
           "properties": {
             "amount": {
-              "type": "integer"
+              "type": "number"
             },
             "currency": {
-              "type": "string"
+              "type": "string",
+              "enum": ["EUR"]
             },
             "user_amount": {
-              "type": "integer"
+              "type": "number"
             },
             "user_currency": {
-              "type": "string"
+              "type": "string",
+              "enum": ["EUR"]
             },
             "comment": {
-              "type": "string"
+              "type": ["string", "null"]
             },
             "tenure": {
-              "type": "string"
+              "type": "string",
+              "enum": ["freehold", "leasehold", "fractional"],
+              "default": "freehold"
             },
             "qualifier": {
-              "type": "string"
+              "type": "string",
+              "enum": ["asking_price", "offers_in_region_of", "offers_in_excess_of", 
+                "auction_guide_price", "price_from", "price_on_application"],
+              "default": "asking_price"
             }
           },
           "required": [
@@ -455,41 +480,47 @@ Versioning follows
             "comment",
             "tenure",
             "qualifier"
-          ]
+          ],
+          "additionalProperties": false
         },
         "room_totals": {
           "type": "object",
           "properties": {
             "bedrooms": {
-              "type": "integer"
+              "type": ["integer", "null"]
             },
             "bathrooms": {
-              "type": "integer"
+              "type": ["integer", "null"]
             },
             "reception_rooms": {
-              "type": "integer"
+              "type": ["integer", "null"]
             }
           },
           "required": [
             "bedrooms",
             "bathrooms",
             "reception_rooms"
-          ]
+          ],
+          "additionalProperties": false
         },
         "floor_area": {
           "type": "object",
           "properties": {
             "size": {
-              "type": "integer"
+              "type": ["number", "null"]
             },
             "unit": {
-              "type": "string"
+              "type": "string",
+              "enum": ["m²", "ac", "ha"],
+              "default": "m²"
             },
             "user_size": {
-              "type": "integer"
+              "type": ["number", "null"]
             },
             "user_unit": {
-              "type": "string"
+              "type": "string",
+              "enum": ["m²", "ac", "ha"],
+              "default": "m²"
             }
           },
           "required": [
@@ -497,22 +528,27 @@ Versioning follows
             "unit",
             "user_size",
             "user_unit"
-          ]
+          ],
+          "additionalProperties": false
         },
         "land_area": {
           "type": "object",
           "properties": {
             "size": {
-              "type": "integer"
+              "type": ["number", "null"]
             },
             "unit": {
-              "type": "string"
+              "type": "string",
+              "enum": ["m²", "ac", "ha"],
+              "default": "m²"
             },
             "user_size": {
-              "type": "integer"
+              "type": ["number", "null"]
             },
             "user_unit": {
-              "type": "string"
+              "type": "string",
+              "enum": ["m²", "ac", "ha"],
+              "default": "m²"
             }
           },
           "required": [
@@ -520,7 +556,8 @@ Versioning follows
             "unit",
             "user_size",
             "user_unit"
-          ]
+          ],
+          "additionalProperties": false
         },
         "diagnostic_surveys": {
           "type": "object",
@@ -529,45 +566,48 @@ Versioning follows
               "type": "object",
               "properties": {
                 "number": {
-                  "type": "integer"
+                  "type": ["number", "null"]
                 },
                 "letter": {
-                  "type": "string"
+                  "type": ["string", "null"]
                 },
                 "date": {
-                  "type": "null"
+                  "type": ["string", null"]
                 }
               },
               "required": [
                 "number",
                 "letter",
                 "date"
-              ]
+              ],
+              "additionalProperties": false
             },
             "ges": {
               "type": "object",
               "properties": {
                 "number": {
-                  "type": "integer"
+                  "type": ["number", "null"]
                 },
                 "letter": {
-                  "type": "string"
+                  "type": ["string", "null"]
                 },
                 "date": {
-                  "type": "null"
+                  "type": ["string", "null"]
                 }
               },
               "required": [
                 "number",
                 "letter",
                 "date"
-              ]
+              ],
+              "additionalProperties": false
             }
           },
           "required": [
             "dpe",
             "ges"
-          ]
+          ],
+          "additionalProperties": false
         },
         "attributes": {
           "type": "object",
@@ -630,7 +670,8 @@ Versioning follows
             "settings",
             "local_surroundings",
             "local_activities"
-          ]
+          ],
+          "additionalProperties": false
         },
         "images": {
           "type": "array",
@@ -641,7 +682,7 @@ Versioning follows
                 "type": "integer"
               },
               "title": {
-                "type": "string"
+                "type": ["string", "null"]
               },
               "cloudinary_account": {
                 "type": "string"
@@ -659,16 +700,17 @@ Versioning follows
                 "type": "integer"
               },
               "format": {
-                "type": "string"
+                "type": "string",
+                "enum": ["jpg", "jpe", "jpeg", "png"]
               },
               "bytes": {
                 "type": "integer"
               },
               "original_url": {
-                "type": "string"
+                "type": ["string", "null"]
               },
               "original_bytes": {
-                "type": "integer"
+                "type": ["integer", "null"]
               }
             },
             "required": [
@@ -683,7 +725,8 @@ Versioning follows
               "bytes",
               "original_url",
               "original_bytes"
-            ]
+            ],
+            "additionalProperties": false
           }
         }
       },
