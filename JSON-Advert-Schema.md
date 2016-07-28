@@ -10,8 +10,7 @@ Versioning follows
 {
   "$schema": "http://iglucentral.com/schemas/com.snowplowanalytics.self-desc/schema/jsonschema/1-0-0#",
   "title": "IFP JSON Advert Schema",
-  "description": "The JSON schema of property adverts within the IFP systems. 
-                 Currently supports sale properties only.",
+  "description": "The JSON schema of property adverts within the IFP systems. Currently supports sale properties only.",
   "self": {
     "vendor": "com.french-property.schemas.json",
     "name": "sale_property_advert",
