@@ -572,7 +572,7 @@ Versioning follows
                   "type": ["string", "null"]
                 },
                 "date": {
-                  "type": ["string", null"]
+                  "type": ["string", "null"]
                 }
               },
               "required": [
