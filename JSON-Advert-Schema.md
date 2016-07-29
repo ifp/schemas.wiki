@@ -614,61 +614,29 @@ Versioning follows
             "types": {
               "type": "array",
               "items": {
-                "type": "string"
+                "type": ["string", "null"],
+                "enum": []
               }
             },
-            "conditions": {
+            "features": {
               "type": "array",
               "items": {
-                "type": "string"
+                "type": ["string", "null"],
+                "enum": []
               }
             },
-            "purposes": {
+            "tags": {
               "type": "array",
               "items": {
-                "type": "string"
+                "type": ["string", "null"],
+                "enum": []
               }
             },
-            "internal_features": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              }
-            },
-            "external_features": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              }
-            },
-            "settings": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              }
-            },
-            "local_surroundings": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              }
-            },
-            "local_activities": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              }
-            }
           },
           "required": [
             "types",
-            "conditions",
-            "purposes",
-            "internal_features",
-            "external_features",
-            "settings",
-            "local_surroundings",
-            "local_activities"
+            "features",
+            "tags",
           ],
           "additionalProperties": false
         },
