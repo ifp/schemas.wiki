@@ -92,7 +92,7 @@ Versioning follows
         },
         "type": {
           "type": ["string", "null"],
-          "enum": ["sale"]
+          "enum": ["sale", "long_term_rental", "short_term_rental"]
         },
         "format": {
           "type": ["string"],
@@ -568,7 +568,8 @@ Versioning follows
                   "type": ["number", "null"]
                 },
                 "letter": {
-                  "type": ["string", "null"]
+                  "type": ["string", "null"],
+                  "enum": ["A", "B", "C", "D", "E", "F", "G"]
                 },
                 "date": {
                   "type": ["string", "null"]
@@ -588,7 +589,8 @@ Versioning follows
                   "type": ["number", "null"]
                 },
                 "letter": {
-                  "type": ["string", "null"]
+                  "type": ["string", "null"],
+                  "enum": ["A", "B", "C", "D", "E", "F", "G"]
                 },
                 "date": {
                   "type": ["string", "null"]
@@ -615,7 +617,13 @@ Versioning follows
               "type": "array",
               "items": {
                 "type": ["string", "null"],
-                "enum": []
+                "enum": ["_unclassified", "apartment", "apartment_building", "bar", "barn",
+                         "bed_and_breakfast", "bungalow", "business", "cafe", "campsite",
+                         "car_parking", "chalet", "chateau", "cottage", "equestrian", "estate",
+                         "farm", "farmhouse", "gite", "hotel", "house", "house_boat", "lake",
+                         "land", "maison_de_maitre", "mansion", "mill", "mobile_home", "office",
+                         "restaurant", "retirement_home", "shop", "studio_apartment", "villa",
+                         "vineyard"]
               }
             },
             "features": {
