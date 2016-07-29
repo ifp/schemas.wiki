@@ -2,4 +2,4 @@
 
 ### Contents
 
-1. [JSON advert schema](https://github.com/ifp/schemas/wiki/JSON-Advert-Schema)
+1. [JSON Advert Schema](https://github.com/ifp/schemas/wiki/JSON-Advert-Schema)

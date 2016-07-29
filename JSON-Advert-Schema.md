@@ -21,7 +21,10 @@ Versioning follows
   "properties": {
     "action": {
       "type": "string",
-      "enum": ["upsert", "delete"]
+      "enum": [
+        "upsert",
+        "delete"
+      ]
     },
     "id": {
       "type": "string"
@@ -61,54 +64,104 @@ Versioning follows
           "type": "string"
         },
         "agency_phone": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "agency_email": {
           "type": "string"
         },
         "agency_office_name": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "agency_office_code": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "agency_office_phone": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "agency_office_email": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "agent_name": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "agent_phone": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "agent_email": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "reference": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "type": {
-          "type": ["string", "null"],
-          "enum": ["sale", "long_term_rental", "short_term_rental"]
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "sale",
+            "long_term_rental",
+            "short_term_rental"
+          ]
         },
         "format": {
-          "type": ["string"],
-          "enum": ["standard", "premium"],
+          "type": [
+            "string"
+          ],
+          "enum": [
+            "standard",
+            "premium"
+          ],
           "default": "standard"
         },
         "status": {
-          "type": ["string"],
-          "enum": ["online", "offline"],
+          "type": [
+            "string"
+          ],
+          "enum": [
+            "online",
+            "offline"
+          ],
           "default": "online"
         },
         "url": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "feed_url": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "created_at": {
           "type": "string",
@@ -119,7 +172,10 @@ Versioning follows
           "format": "date-time"
         },
         "live_at": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "format": "date-time"
         },
         "significantly_updated_at": {
@@ -165,21 +221,34 @@ Versioning follows
       "properties": {
         "status": {
           "type": "string",
-          "enum": ["for_sale", "let", "sold", "sold_subject_to_contract", 
-            "to_let", "under_offer", "withdrawn"],
+          "enum": [
+            "for_sale",
+            "let",
+            "sold",
+            "sold_subject_to_contract",
+            "to_let",
+            "under_offer",
+            "withdrawn"
+          ],
           "default": "for_sale"
         },
         "title_en": {
           "type": "string"
         },
         "title_fr": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "description_en": {
           "type": "string"
         },
         "description_fr": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "geo": {
           "type": "object",
@@ -219,120 +288,497 @@ Versioning follows
                     },
                     "region_name": {
                       "type": "string",
-                      "enum": ["Auvergne-Rhône-Alpes", "Brittany", "Burgundy-Franche-Comté", 
-                        "Centre-Val de Loire", "Corsica", "Grand Est", "Hauts-de-France", 
-                        "Normandy", "Nouvelle Aquitaine", "Occitanie", "Paris Ile-de-France", 
-                        "Pays de la Loire", "Provence-Alpes-Côte d'Azur"]
+                      "enum": [
+                        "Auvergne-Rhône-Alpes",
+                        "Brittany",
+                        "Burgundy-Franche-Comté",
+                        "Centre-Val de Loire",
+                        "Corsica",
+                        "Grand Est",
+                        "Hauts-de-France",
+                        "Normandy",
+                        "Nouvelle Aquitaine",
+                        "Occitanie",
+                        "Paris Ile-de-France",
+                        "Pays de la Loire",
+                        "Provence-Alpes-Côte d'Azur"
+                      ]
                     },
                     "region_tag": {
                       "type": "string",
-                      "enum": ["auvergne-rhone-alpes", "brittany", "burgundy-franche-comte", 
-                        "centre-val de loire", "corsica", "grand est", "hauts-de-france", 
-                        "normandy", "nouvelle aquitaine", "occitanie", "paris ile-de-france", 
-                        "pays de la loire", "provence-alpes-cote d'azur"]
+                      "enum": [
+                        "auvergne-rhone-alpes",
+                        "brittany",
+                        "burgundy-franche-comte",
+                        "centre-val de loire",
+                        "corsica",
+                        "grand est",
+                        "hauts-de-france",
+                        "normandy",
+                        "nouvelle aquitaine",
+                        "occitanie",
+                        "paris ile-de-france",
+                        "pays de la loire",
+                        "provence-alpes-cote d'azur"
+                      ]
                     },
                     "old_region_name": {
                       "type": "string",
-                      "enum": ["Alsace", "Aquitaine", "Auvergne", "Brittany", "Burgundy", 
-                        "Centre-Val de Loire", "Champagne-Ardenne", "Corsica", "Franche-Comté", 
-                        "Languedoc-Roussillon", "Limousin", "Lorraine", "Lower-Normandy", 
-                        "Midi-Pyrénées", "Nord-Pas-de-Calais", "Paris Ile-de-France", 
-                        "Pays de la Loire", "Picardy", "Poitou-Charentes", 
-                        "Provence-Alpes-Côte d'Azur", "Rhône-Alpes", "Upper-Normandy"]
+                      "enum": [
+                        "Alsace",
+                        "Aquitaine",
+                        "Auvergne",
+                        "Brittany",
+                        "Burgundy",
+                        "Centre-Val de Loire",
+                        "Champagne-Ardenne",
+                        "Corsica",
+                        "Franche-Comté",
+                        "Languedoc-Roussillon",
+                        "Limousin",
+                        "Lorraine",
+                        "Lower-Normandy",
+                        "Midi-Pyrénées",
+                        "Nord-Pas-de-Calais",
+                        "Paris Ile-de-France",
+                        "Pays de la Loire",
+                        "Picardy",
+                        "Poitou-Charentes",
+                        "Provence-Alpes-Côte d'Azur",
+                        "Rhône-Alpes",
+                        "Upper-Normandy"
+                      ]
                     },
                     "old_region_tag": {
                       "type": "string",
-                      "enum": ["alsace", "aquitaine", "auvergne", "brittany", "burgundy", 
-                        "centre-val de loire", "champagne-ardenne", "corsica", "franche-comte", 
-                        "languedoc-roussillon", "limousin", "lorraine", "lower-normandy", 
-                        "midi-pyrenees", "nord-pas-de-calais", "paris ile-de-france", 
-                        "pays de la loire", "picardy", "poitou-charentes", 
-                        "provence-alpes-cote d'azur", "rhone-alpes", "upper-normandy"]
+                      "enum": [
+                        "alsace",
+                        "aquitaine",
+                        "auvergne",
+                        "brittany",
+                        "burgundy",
+                        "centre-val de loire",
+                        "champagne-ardenne",
+                        "corsica",
+                        "franche-comte",
+                        "languedoc-roussillon",
+                        "limousin",
+                        "lorraine",
+                        "lower-normandy",
+                        "midi-pyrenees",
+                        "nord-pas-de-calais",
+                        "paris ile-de-france",
+                        "pays de la loire",
+                        "picardy",
+                        "poitou-charentes",
+                        "provence-alpes-cote d'azur",
+                        "rhone-alpes",
+                        "upper-normandy"
+                      ]
                     },
                     "department_name": {
                       "type": "string",
-                      "enum": ["Ain", "Aisne", "Allier", "Alpes-Maritimes", 
-                        "Alpes-de-Haute-Provence", "Ardennes", "Ardèche", "Ariège", "Aube", 
-                        "Aude", "Aveyron", "Bas-Rhin", "Bouches-du-Rhône", "Calvados", "Cantal", 
-                        "Charente", "Charente-Maritime", "Cher", "Corrèze", "Corse-du-Sud", 
-                        "Creuse", "Côte-d'Or", "Côtes-d'Armor", "Deux-Sèvres", "Dordogne", 
-                        "Doubs", "Drôme", "Essonne", "Eure", "Eure-et-Loir", "Finistère", 
-                        "Gard", "Gers", "Gironde", "Haut-Rhin", "Haute-Corse", "Haute-Garonne", 
-                        "Haute-Loire", "Haute-Marne", "Haute-Savoie", "Haute-Saône", 
-                        "Haute-Vienne", "Hautes-Alpes", "Hautes-Pyrénées", "Hauts-de-Seine", 
-                        "Hérault", "Ille-et-Vilaine", "Indre", "Indre-et-Loire", "Isère", "Jura", 
-                        "Landes", "Loir-et-Cher", "Loire", "Loire-Atlantique", "Loiret", "Lot", 
-                        "Lot-et-Garonne", "Lozère", "Maine-et-Loire", "Manche", "Marne", 
-                        "Mayenne", "Meurthe-et-Moselle", "Meuse", "Morbihan", "Moselle", "Nièvre", 
-                        "Nord", "Oise", "Orne", "Paris", "Pas-de-Calais", "Puy-de-Dôme", 
-                        "Pyrénées-Atlantiques", "Pyrénées-Orientales", "Rhône", "Sarthe", 
-                        "Savoie", "Saône-et-Loire", "Seine-Maritime", "Seine-Saint-Denis", 
-                        "Seine-et-Marne", "Somme", "Tarn", "Tarn-et-Garonne", 
-                        "Territoire de Belfort", "Val-d'Oise", "Val-de-Marne", "Var", "Vaucluse", 
-                        "Vendée", "Vienne", "Vosges", "Yonne", "Yvelines"]
+                      "enum": [
+                        "Ain",
+                        "Aisne",
+                        "Allier",
+                        "Alpes-Maritimes",
+                        "Alpes-de-Haute-Provence",
+                        "Ardennes",
+                        "Ardèche",
+                        "Ariège",
+                        "Aube",
+                        "Aude",
+                        "Aveyron",
+                        "Bas-Rhin",
+                        "Bouches-du-Rhône",
+                        "Calvados",
+                        "Cantal",
+                        "Charente",
+                        "Charente-Maritime",
+                        "Cher",
+                        "Corrèze",
+                        "Corse-du-Sud",
+                        "Creuse",
+                        "Côte-d'Or",
+                        "Côtes-d'Armor",
+                        "Deux-Sèvres",
+                        "Dordogne",
+                        "Doubs",
+                        "Drôme",
+                        "Essonne",
+                        "Eure",
+                        "Eure-et-Loir",
+                        "Finistère",
+                        "Gard",
+                        "Gers",
+                        "Gironde",
+                        "Haut-Rhin",
+                        "Haute-Corse",
+                        "Haute-Garonne",
+                        "Haute-Loire",
+                        "Haute-Marne",
+                        "Haute-Savoie",
+                        "Haute-Saône",
+                        "Haute-Vienne",
+                        "Hautes-Alpes",
+                        "Hautes-Pyrénées",
+                        "Hauts-de-Seine",
+                        "Hérault",
+                        "Ille-et-Vilaine",
+                        "Indre",
+                        "Indre-et-Loire",
+                        "Isère",
+                        "Jura",
+                        "Landes",
+                        "Loir-et-Cher",
+                        "Loire",
+                        "Loire-Atlantique",
+                        "Loiret",
+                        "Lot",
+                        "Lot-et-Garonne",
+                        "Lozère",
+                        "Maine-et-Loire",
+                        "Manche",
+                        "Marne",
+                        "Mayenne",
+                        "Meurthe-et-Moselle",
+                        "Meuse",
+                        "Morbihan",
+                        "Moselle",
+                        "Nièvre",
+                        "Nord",
+                        "Oise",
+                        "Orne",
+                        "Paris",
+                        "Pas-de-Calais",
+                        "Puy-de-Dôme",
+                        "Pyrénées-Atlantiques",
+                        "Pyrénées-Orientales",
+                        "Rhône",
+                        "Sarthe",
+                        "Savoie",
+                        "Saône-et-Loire",
+                        "Seine-Maritime",
+                        "Seine-Saint-Denis",
+                        "Seine-et-Marne",
+                        "Somme",
+                        "Tarn",
+                        "Tarn-et-Garonne",
+                        "Territoire de Belfort",
+                        "Val-d'Oise",
+                        "Val-de-Marne",
+                        "Var",
+                        "Vaucluse",
+                        "Vendée",
+                        "Vienne",
+                        "Vosges",
+                        "Yonne",
+                        "Yvelines"
+                      ]
                     },
                     "department_full_name": {
                       "type": "string",
-                      "enum": ["Ain (01)", "Aisne (02)", "Allier (03)", 
-                        "Alpes-de-Haute-Provence (04)", "Hautes-Alpes (05)", "Alpes-Maritimes (06)", 
-                        "Ardèche (07)", "Ardennes (08)", "Ariège (09)", "Aube (10)", "Aude (11)", 
-                        "Aveyron (12)", "Bouches-du-Rhône (13)", "Calvados (14)", "Cantal (15)", 
-                        "Charente (16)", "Charente-Maritime (17)", "Cher (18)", "Corrèze (19)", 
-                        "Corse-du-Sud (2A)", "Haute-Corse (2B)", "Côte-d'Or (21)", 
-                        "Côtes-d'Armor (22)", "Creuse (23)", "Dordogne (24)", "Doubs (25)", 
-                        "Drôme (26)", "Eure (27)", "Eure-et-Loir (28)", "Finistère (29)", 
-                        "Gard (30)", "Haute-Garonne (31)", "Gers (32)", "Gironde (33)", 
-                        "Hérault (34)", "Ille-et-Vilaine (35)", "Indre (36)", "Indre-et-Loire (37)", 
-                        "Isère (38)", "Jura (39)", "Landes (40)", "Loir-et-Cher (41)", "Loire (42)", 
-                        "Haute-Loire (43)", "Loire-Atlantique (44)", "Loiret (45)", "Lot (46)", 
-                        "Lot-et-Garonne (47)", "Lozère (48)", "Maine-et-Loire (49)", "Manche (50)", 
-                        "Marne (51)", "Haute-Marne (52)", "Mayenne (53)", "Meurthe-et-Moselle (54)", 
-                        "Meuse (55)", "Morbihan (56)", "Moselle (57)", "Nièvre (58)", "Nord (59)", 
-                        "Oise (60)", "Orne (61)", "Pas-de-Calais (62)", "Puy-de-Dôme (63)", 
-                        "Pyrénées-Atlantiques (64)", "Hautes-Pyrénées (65)", 
-                        "Pyrénées-Orientales (66)", "Bas-Rhin (67)", "Haut-Rhin (68)", "Rhône (69)", 
-                        "Haute-Saône (70)", "Saône-et-Loire (71)", "Sarthe (72)", "Savoie (73)", 
-                        "Haute-Savoie (74)", "Paris (75)", "Seine-Maritime (76)",
-                        "Seine-et-Marne (77)", "Yvelines (78)", "Deux-Sèvres (79)", "Somme (80)", 
-                        "Tarn (81)", "Tarn-et-Garonne (82)", "Var (83)", "Vaucluse (84)", 
-                        "Vendée (85)", "Vienne (86)", "Haute-Vienne (87)", "Vosges (88)", 
-                        "Yonne (89)", "Territoire de Belfort (90)", "Essonne (91)", 
-                        "Hauts-de-Seine (92)", "Seine-Saint-Denis (93)", "Val-de-Marne (94)", 
-                        "Val-d'Oise (95)"]
+                      "enum": [
+                        "Ain (01)",
+                        "Aisne (02)",
+                        "Allier (03)",
+                        "Alpes-de-Haute-Provence (04)",
+                        "Hautes-Alpes (05)",
+                        "Alpes-Maritimes (06)",
+                        "Ardèche (07)",
+                        "Ardennes (08)",
+                        "Ariège (09)",
+                        "Aube (10)",
+                        "Aude (11)",
+                        "Aveyron (12)",
+                        "Bouches-du-Rhône (13)",
+                        "Calvados (14)",
+                        "Cantal (15)",
+                        "Charente (16)",
+                        "Charente-Maritime (17)",
+                        "Cher (18)",
+                        "Corrèze (19)",
+                        "Corse-du-Sud (2A)",
+                        "Haute-Corse (2B)",
+                        "Côte-d'Or (21)",
+                        "Côtes-d'Armor (22)",
+                        "Creuse (23)",
+                        "Dordogne (24)",
+                        "Doubs (25)",
+                        "Drôme (26)",
+                        "Eure (27)",
+                        "Eure-et-Loir (28)",
+                        "Finistère (29)",
+                        "Gard (30)",
+                        "Haute-Garonne (31)",
+                        "Gers (32)",
+                        "Gironde (33)",
+                        "Hérault (34)",
+                        "Ille-et-Vilaine (35)",
+                        "Indre (36)",
+                        "Indre-et-Loire (37)",
+                        "Isère (38)",
+                        "Jura (39)",
+                        "Landes (40)",
+                        "Loir-et-Cher (41)",
+                        "Loire (42)",
+                        "Haute-Loire (43)",
+                        "Loire-Atlantique (44)",
+                        "Loiret (45)",
+                        "Lot (46)",
+                        "Lot-et-Garonne (47)",
+                        "Lozère (48)",
+                        "Maine-et-Loire (49)",
+                        "Manche (50)",
+                        "Marne (51)",
+                        "Haute-Marne (52)",
+                        "Mayenne (53)",
+                        "Meurthe-et-Moselle (54)",
+                        "Meuse (55)",
+                        "Morbihan (56)",
+                        "Moselle (57)",
+                        "Nièvre (58)",
+                        "Nord (59)",
+                        "Oise (60)",
+                        "Orne (61)",
+                        "Pas-de-Calais (62)",
+                        "Puy-de-Dôme (63)",
+                        "Pyrénées-Atlantiques (64)",
+                        "Hautes-Pyrénées (65)",
+                        "Pyrénées-Orientales (66)",
+                        "Bas-Rhin (67)",
+                        "Haut-Rhin (68)",
+                        "Rhône (69)",
+                        "Haute-Saône (70)",
+                        "Saône-et-Loire (71)",
+                        "Sarthe (72)",
+                        "Savoie (73)",
+                        "Haute-Savoie (74)",
+                        "Paris (75)",
+                        "Seine-Maritime (76)",
+                        "Seine-et-Marne (77)",
+                        "Yvelines (78)",
+                        "Deux-Sèvres (79)",
+                        "Somme (80)",
+                        "Tarn (81)",
+                        "Tarn-et-Garonne (82)",
+                        "Var (83)",
+                        "Vaucluse (84)",
+                        "Vendée (85)",
+                        "Vienne (86)",
+                        "Haute-Vienne (87)",
+                        "Vosges (88)",
+                        "Yonne (89)",
+                        "Territoire de Belfort (90)",
+                        "Essonne (91)",
+                        "Hauts-de-Seine (92)",
+                        "Seine-Saint-Denis (93)",
+                        "Val-de-Marne (94)",
+                        "Val-d'Oise (95)"
+                      ]
                     },
                     "department_code": {
                       "type": "string",
-                      "enum": ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", 
-                        "13", "14", "15", "16", "17", "18", "19", "2A", "2B", "21", "22", "23", "24", 
-                        "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", 
-                        "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", 
-                        "51", "52", "53", "54", "55", "56", "57", "58", "59", "60", "61", "62", "63", 
-                        "64", "65", "66", "67", "68", "69", "70", "71", "72", "73", "74", "75", "76", 
-                        "77", "78", "79", "80", "81", "82", "83", "84", "85", "86", "87", "88", "89", 
-                        "90", "91", "92", "93", "94", "95"]
+                      "enum": [
+                        "01",
+                        "02",
+                        "03",
+                        "04",
+                        "05",
+                        "06",
+                        "07",
+                        "08",
+                        "09",
+                        "10",
+                        "11",
+                        "12",
+                        "13",
+                        "14",
+                        "15",
+                        "16",
+                        "17",
+                        "18",
+                        "19",
+                        "2A",
+                        "2B",
+                        "21",
+                        "22",
+                        "23",
+                        "24",
+                        "25",
+                        "26",
+                        "27",
+                        "28",
+                        "29",
+                        "30",
+                        "31",
+                        "32",
+                        "33",
+                        "34",
+                        "35",
+                        "36",
+                        "37",
+                        "38",
+                        "39",
+                        "40",
+                        "41",
+                        "42",
+                        "43",
+                        "44",
+                        "45",
+                        "46",
+                        "47",
+                        "48",
+                        "49",
+                        "50",
+                        "51",
+                        "52",
+                        "53",
+                        "54",
+                        "55",
+                        "56",
+                        "57",
+                        "58",
+                        "59",
+                        "60",
+                        "61",
+                        "62",
+                        "63",
+                        "64",
+                        "65",
+                        "66",
+                        "67",
+                        "68",
+                        "69",
+                        "70",
+                        "71",
+                        "72",
+                        "73",
+                        "74",
+                        "75",
+                        "76",
+                        "77",
+                        "78",
+                        "79",
+                        "80",
+                        "81",
+                        "82",
+                        "83",
+                        "84",
+                        "85",
+                        "86",
+                        "87",
+                        "88",
+                        "89",
+                        "90",
+                        "91",
+                        "92",
+                        "93",
+                        "94",
+                        "95"
+                      ]
                     },
                     "department_tag": {
                       "type": "string",
-                      "enum": ["ain", "aisne", "allier", "alpes-maritimes", 
-                        "alpes-de-haute-provence", "ardennes", "ardeche", "ariege", "aube", 
-                        "aude", "aveyron", "bas-rhin", "bouches-du-rhone", "calvados", 
-                        "cantal", "charente", "charente-maritime", "cher", "correze", 
-                        "corse-du-sud", "creuse", "cote-d'or", "cotes-d'armor", "deux-sevres", 
-                        "dordogne", "doubs", "drome", "essonne", "eure", "eure-et-loir", 
-                        "finistere", "gard", "gers", "gironde", "haut-rhin", "haute-corse", 
-                        "haute-garonne", "haute-loire", "haute-marne", "haute-savoie", 
-                        "haute-saone", "haute-vienne", "hautes-alpes", "hautes-pyrenees", 
-                        "hauts-de-seine", "herault", "ille-et-vilaine", "indre", 
-                        "indre-et-loire", "isere", "jura", "landes", "loir-et-cher", "loire", 
-                        "loire-atlantique", "loiret", "lot", "lot-et-garonne", "lozere", 
-                        "maine-et-loire", "manche", "marne", "mayenne", "meurthe-et-moselle", 
-                        "meuse", "morbihan", "moselle", "nievre", "nord", "oise", "orne", 
-                        "paris", "pas-de-calais", "puy-de-dome", "pyrenees-atlantiques", 
-                        "pyrenees-orientales", "rhone", "sarthe", "savoie", "saone-et-loire", 
-                        "seine-maritime", "seine-saint-denis", "seine-et-marne", "somme", 
-                        "tarn", "tarn-et-garonne", "territoire de belfort", "val-d'oise", 
-                        "val-de-marne", "var", "vaucluse", "vendee", "vienne", "vosges", 
-                        "yonne", "yvelines"]
+                      "enum": [
+                        "ain",
+                        "aisne",
+                        "allier",
+                        "alpes-maritimes",
+                        "alpes-de-haute-provence",
+                        "ardennes",
+                        "ardeche",
+                        "ariege",
+                        "aube",
+                        "aude",
+                        "aveyron",
+                        "bas-rhin",
+                        "bouches-du-rhone",
+                        "calvados",
+                        "cantal",
+                        "charente",
+                        "charente-maritime",
+                        "cher",
+                        "correze",
+                        "corse-du-sud",
+                        "creuse",
+                        "cote-d'or",
+                        "cotes-d'armor",
+                        "deux-sevres",
+                        "dordogne",
+                        "doubs",
+                        "drome",
+                        "essonne",
+                        "eure",
+                        "eure-et-loir",
+                        "finistere",
+                        "gard",
+                        "gers",
+                        "gironde",
+                        "haut-rhin",
+                        "haute-corse",
+                        "haute-garonne",
+                        "haute-loire",
+                        "haute-marne",
+                        "haute-savoie",
+                        "haute-saone",
+                        "haute-vienne",
+                        "hautes-alpes",
+                        "hautes-pyrenees",
+                        "hauts-de-seine",
+                        "herault",
+                        "ille-et-vilaine",
+                        "indre",
+                        "indre-et-loire",
+                        "isere",
+                        "jura",
+                        "landes",
+                        "loir-et-cher",
+                        "loire",
+                        "loire-atlantique",
+                        "loiret",
+                        "lot",
+                        "lot-et-garonne",
+                        "lozere",
+                        "maine-et-loire",
+                        "manche",
+                        "marne",
+                        "mayenne",
+                        "meurthe-et-moselle",
+                        "meuse",
+                        "morbihan",
+                        "moselle",
+                        "nievre",
+                        "nord",
+                        "oise",
+                        "orne",
+                        "paris",
+                        "pas-de-calais",
+                        "puy-de-dome",
+                        "pyrenees-atlantiques",
+                        "pyrenees-orientales",
+                        "rhone",
+                        "sarthe",
+                        "savoie",
+                        "saone-et-loire",
+                        "seine-maritime",
+                        "seine-saint-denis",
+                        "seine-et-marne",
+                        "somme",
+                        "tarn",
+                        "tarn-et-garonne",
+                        "territoire de belfort",
+                        "val-d'oise",
+                        "val-de-marne",
+                        "var",
+                        "vaucluse",
+                        "vendee",
+                        "vienne",
+                        "vosges",
+                        "yonne",
+                        "yvelines"
+                      ]
                     },
                     "commune_id": {
                       "type": "integer"
@@ -398,28 +844,46 @@ Versioning follows
                 "data",
                 "legacy_data"
               ],
-            "additionalProperties": false
+              "additionalProperties": false
             },
             "user_data": {
               "type": "object",
               "properties": {
                 "location": {
-                  "type": ["string", "null"]
+                  "type": [
+                    "string",
+                    "null"
+                  ]
                 },
                 "nearest_town": {
-                  "type": ["string", "null"]
+                  "type": [
+                    "string",
+                    "null"
+                  ]
                 },
                 "post_code": {
-                  "type": ["string", "null"]
+                  "type": [
+                    "string",
+                    "null"
+                  ]
                 },
                 "department": {
-                  "type": ["string", "null"]
+                  "type": [
+                    "string",
+                    "null"
+                  ]
                 },
                 "department_name": {
-                  "type": ["string", "null"]
+                  "type": [
+                    "string",
+                    "null"
+                  ]
                 },
                 "department_code": {
-                  "type": ["string", "null"]
+                  "type": [
+                    "string",
+                    "null"
+                  ]
                 }
               },
               "required": [
@@ -447,27 +911,44 @@ Versioning follows
             },
             "currency": {
               "type": "string",
-              "enum": ["EUR"]
+              "enum": [
+                "EUR"
+              ]
             },
             "user_amount": {
               "type": "number"
             },
             "user_currency": {
               "type": "string",
-              "enum": ["EUR"]
+              "enum": [
+                "EUR"
+              ]
             },
             "comment": {
-              "type": ["string", "null"]
+              "type": [
+                "string",
+                "null"
+              ]
             },
             "tenure": {
               "type": "string",
-              "enum": ["freehold", "leasehold", "fractional"],
+              "enum": [
+                "freehold",
+                "leasehold",
+                "fractional"
+              ],
               "default": "freehold"
             },
             "qualifier": {
               "type": "string",
-              "enum": ["asking_price", "offers_in_region_of", "offers_in_excess_of", 
-                "auction_guide_price", "price_from", "price_on_application"],
+              "enum": [
+                "asking_price",
+                "offers_in_region_of",
+                "offers_in_excess_of",
+                "auction_guide_price",
+                "price_from",
+                "price_on_application"
+              ],
               "default": "asking_price"
             }
           },
@@ -486,13 +967,22 @@ Versioning follows
           "type": "object",
           "properties": {
             "bedrooms": {
-              "type": ["integer", "null"]
+              "type": [
+                "integer",
+                "null"
+              ]
             },
             "bathrooms": {
-              "type": ["integer", "null"]
+              "type": [
+                "integer",
+                "null"
+              ]
             },
             "reception_rooms": {
-              "type": ["integer", "null"]
+              "type": [
+                "integer",
+                "null"
+              ]
             }
           },
           "required": [
@@ -506,19 +996,33 @@ Versioning follows
           "type": "object",
           "properties": {
             "size": {
-              "type": ["number", "null"]
+              "type": [
+                "number",
+                "null"
+              ]
             },
             "unit": {
               "type": "string",
-              "enum": ["m²", "ac", "ha"],
+              "enum": [
+                "m²",
+                "ac",
+                "ha"
+              ],
               "default": "m²"
             },
             "user_size": {
-              "type": ["number", "null"]
+              "type": [
+                "number",
+                "null"
+              ]
             },
             "user_unit": {
               "type": "string",
-              "enum": ["m²", "ac", "ha"],
+              "enum": [
+                "m²",
+                "ac",
+                "ha"
+              ],
               "default": "m²"
             }
           },
@@ -534,19 +1038,33 @@ Versioning follows
           "type": "object",
           "properties": {
             "size": {
-              "type": ["number", "null"]
+              "type": [
+                "number",
+                "null"
+              ]
             },
             "unit": {
               "type": "string",
-              "enum": ["m²", "ac", "ha"],
+              "enum": [
+                "m²",
+                "ac",
+                "ha"
+              ],
               "default": "m²"
             },
             "user_size": {
-              "type": ["number", "null"]
+              "type": [
+                "number",
+                "null"
+              ]
             },
             "user_unit": {
               "type": "string",
-              "enum": ["m²", "ac", "ha"],
+              "enum": [
+                "m²",
+                "ac",
+                "ha"
+              ],
               "default": "m²"
             }
           },
@@ -565,14 +1083,31 @@ Versioning follows
               "type": "object",
               "properties": {
                 "number": {
-                  "type": ["number", "null"]
+                  "type": [
+                    "number",
+                    "null"
+                  ]
                 },
                 "letter": {
-                  "type": ["string", "null"],
-                  "enum": ["A", "B", "C", "D", "E", "F", "G"]
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "A",
+                    "B",
+                    "C",
+                    "D",
+                    "E",
+                    "F",
+                    "G"
+                  ]
                 },
                 "date": {
-                  "type": ["string", "null"]
+                  "type": [
+                    "string",
+                    "null"
+                  ]
                 }
               },
               "required": [
@@ -586,14 +1121,31 @@ Versioning follows
               "type": "object",
               "properties": {
                 "number": {
-                  "type": ["number", "null"]
+                  "type": [
+                    "number",
+                    "null"
+                  ]
                 },
                 "letter": {
-                  "type": ["string", "null"],
-                  "enum": ["A", "B", "C", "D", "E", "F", "G"]
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "A",
+                    "B",
+                    "C",
+                    "D",
+                    "E",
+                    "F",
+                    "G"
+                  ]
                 },
                 "date": {
-                  "type": ["string", "null"]
+                  "type": [
+                    "string",
+                    "null"
+                  ]
                 }
               },
               "required": [
@@ -616,35 +1168,86 @@ Versioning follows
             "types": {
               "type": "array",
               "items": {
-                "type": ["string", "null"],
-                "enum": ["_unclassified", "apartment", "apartment_building", "bar", "barn",
-                  "bed_and_breakfast", "bungalow", "business", "cafe", "campsite",
-                  "car_parking", "chalet", "chateau", "cottage", "equestrian", "estate",
-                  "farm", "farmhouse", "gite", "hotel", "house", "house_boat", "lake",
-                  "land", "maison_de_maitre", "mansion", "mill", "mobile_home", "office",
-                  "restaurant", "retirement_home", "shop", "studio_apartment", "villa",
-                  "vineyard"]
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "_unclassified",
+                  "apartment",
+                  "apartment_building",
+                  "bar",
+                  "barn",
+                  "bed_and_breakfast",
+                  "bungalow",
+                  "business",
+                  "cafe",
+                  "campsite",
+                  "car_parking",
+                  "chalet",
+                  "chateau",
+                  "cottage",
+                  "equestrian",
+                  "estate",
+                  "farm",
+                  "farmhouse",
+                  "gite",
+                  "hotel",
+                  "house",
+                  "house_boat",
+                  "lake",
+                  "land",
+                  "maison_de_maitre",
+                  "mansion",
+                  "mill",
+                  "mobile_home",
+                  "office",
+                  "restaurant",
+                  "retirement_home",
+                  "shop",
+                  "studio_apartment",
+                  "villa",
+                  "vineyard"
+                ]
               }
             },
             "features": {
               "type": "array",
               "items": {
-                "type": ["string", "null"],
-                "enum": []
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "swimming_pool",
+                  "balcony",
+                  "terrace",
+                  "disabled_access",
+                  "outbuildings",
+                  "tennis_court",
+                  "lake",
+                  "river",
+                  "wood",
+                  "double_glazing",
+                  "central_heating"
+                ]
               }
             },
             "tags": {
               "type": "array",
               "items": {
-                "type": ["string", "null"],
+                "type": [
+                  "string",
+                  "null"
+                ],
                 "enum": []
               }
-            },
+            }
           },
           "required": [
             "types",
             "features",
-            "tags",
+            "tags"
           ],
           "additionalProperties": false
         },
@@ -657,7 +1260,10 @@ Versioning follows
                 "type": "integer"
               },
               "title": {
-                "type": ["string", "null"]
+                "type": [
+                  "string",
+                  "null"
+                ]
               },
               "cloudinary_account": {
                 "type": "string"
@@ -676,16 +1282,27 @@ Versioning follows
               },
               "format": {
                 "type": "string",
-                "enum": ["jpg", "jpe", "jpeg", "png"]
+                "enum": [
+                  "jpg",
+                  "jpe",
+                  "jpeg",
+                  "png"
+                ]
               },
               "bytes": {
                 "type": "integer"
               },
               "original_url": {
-                "type": ["string", "null"]
+                "type": [
+                  "string",
+                  "null"
+                ]
               },
               "original_bytes": {
-                "type": ["integer", "null"]
+                "type": [
+                  "integer",
+                  "null"
+                ]
               }
             },
             "required": [
