@@ -1,6 +1,5 @@
-# Advert Import Wiki
+# IFP Schemas Wiki
 
 ### Contents
 
-1. JSON advert schema
-2. Templates and Mappers
+1. [JSON advert schema](https://github.com/ifp/schemas/wiki/JSON-Advert-Schema)
