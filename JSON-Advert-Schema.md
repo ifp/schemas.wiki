@@ -618,12 +618,12 @@ Versioning follows
               "items": {
                 "type": ["string", "null"],
                 "enum": ["_unclassified", "apartment", "apartment_building", "bar", "barn",
-                         "bed_and_breakfast", "bungalow", "business", "cafe", "campsite",
-                         "car_parking", "chalet", "chateau", "cottage", "equestrian", "estate",
-                         "farm", "farmhouse", "gite", "hotel", "house", "house_boat", "lake",
-                         "land", "maison_de_maitre", "mansion", "mill", "mobile_home", "office",
-                         "restaurant", "retirement_home", "shop", "studio_apartment", "villa",
-                         "vineyard"]
+                  "bed_and_breakfast", "bungalow", "business", "cafe", "campsite",
+                  "car_parking", "chalet", "chateau", "cottage", "equestrian", "estate",
+                  "farm", "farmhouse", "gite", "hotel", "house", "house_boat", "lake",
+                  "land", "maison_de_maitre", "mansion", "mill", "mobile_home", "office",
+                  "restaurant", "retirement_home", "shop", "studio_apartment", "villa",
+                  "vineyard"]
               }
             },
             "features": {
