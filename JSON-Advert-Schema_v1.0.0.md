@@ -273,6 +273,16 @@ Versioning follows
             "null"
           ]
         },
+        "highlights": {
+          "type": "array",
+          "items": {
+            "type": [
+              "string",
+            ]
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
         "geo": {
           "type": "object",
           "properties": {
