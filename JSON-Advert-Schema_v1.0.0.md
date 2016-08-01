@@ -183,11 +183,34 @@ Versioning follows
           "format": "date-time"
         },
         "restrict_site_visibility": {
-          "type": "array",
-          "items": {
-            "type": "string"
+          "type": "object",
+          "properties": {
+            "applicable_sites": {
+              "type": "array",
+              "items": {
+                "type": [
+                  "string"
+                ]
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            "unapplicable_sites": {
+              "type": "array",
+              "items": {
+                "type": [
+                  "string"
+                ]
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            }
           },
-          "uniqueItems": true
+          "required": [
+            "applicable_sites",
+            "unapplicable_sites"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [
@@ -1169,8 +1192,7 @@ Versioning follows
               "type": "array",
               "items": {
                 "type": [
-                  "string",
-                  "null"
+                  "string"
                 ],
                 "enum": [
                   "_unclassified",
@@ -1209,7 +1231,9 @@ Versioning follows
                   "villa",
                   "vineyard"
                 ]
-              }
+              },
+              "minItems": 0,
+              "uniqueItems": true
             },
             "features": {
               "type": "array",
@@ -1231,7 +1255,9 @@ Versioning follows
                   "double_glazing",
                   "central_heating"
                 ]
-              }
+              },
+              "minItems": 0,
+              "uniqueItems": true
             },
             "tags": {
               "type": "array",
@@ -1241,7 +1267,9 @@ Versioning follows
                   "null"
                 ],
                 "enum": []
-              }
+              },
+              "minItems": 0,
+              "uniqueItems": true
             }
           },
           "required": [
@@ -1319,7 +1347,9 @@ Versioning follows
               "original_bytes"
             ],
             "additionalProperties": false
-          }
+          },
+          "minItems": 0,
+          "uniqueItems": true
         }
       },
       "required": [
