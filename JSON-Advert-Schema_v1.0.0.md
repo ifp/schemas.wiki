@@ -1109,7 +1109,7 @@ Versioning follows
           ],
           "additionalProperties": false
         },
-        "diagnostic_surveys": {
+        "energy_certificates": {
           "type": "object",
           "properties": {
             "dpe": {
