@@ -1017,6 +1017,12 @@ Versioning follows
                 "null"
               ]
             },
+            "shower_rooms": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
             "wc": {
               "type": [
                 "integer",
