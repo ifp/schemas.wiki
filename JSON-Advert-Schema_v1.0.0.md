@@ -1023,7 +1023,7 @@ Versioning follows
                 "null"
               ]
             },
-            "wc": {
+            "water_closets": {
               "type": [
                 "integer",
                 "null"
@@ -1034,7 +1034,7 @@ Versioning follows
             "bedrooms",
             "bathrooms",
             "reception_rooms",
-            "wc"
+            "water_closets"
           ],
           "additionalProperties": false
         },
