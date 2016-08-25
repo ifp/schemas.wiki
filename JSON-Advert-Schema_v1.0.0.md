@@ -1551,6 +1551,9 @@ Versioning follows
         "virtual_tours"
       ],
       "additionalProperties": false
+    },
+    "original_property": {
+      "additionalProperties": true
     }
   },
   "required": [
@@ -1560,7 +1563,8 @@ Versioning follows
     "created_at",
     "metadata",
     "advert",
-    "property"
+    "property",
+    "original_property"
   ],
   "additionalProperties": false
 }
