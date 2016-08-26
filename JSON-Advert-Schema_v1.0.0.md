@@ -1258,7 +1258,7 @@ Versioning follows
                   "vineyard"
                 ]
               },
-              "minItems": 0,
+              "minItems": 1,
               "uniqueItems": true
             },
             "features": {
