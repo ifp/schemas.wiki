@@ -19,13 +19,10 @@ Property Styles
 *  single_storey
 
 Usages
-*  equestrian
+*  equestrian_potential
 *  fishing
 *  gite_potential
 *  revenue_generating
 
 Conditions
-*  furnished
-*  new
-*  renovated_restored
-*  to_renovate
+*  renovation_project
